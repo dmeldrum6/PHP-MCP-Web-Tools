@@ -1,5 +1,7 @@
 # PHP MCP Web Tools
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dmeldrum6-php-mcp-web-tools-baacc6f8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dmeldrum6-php-mcp-web-tools-baacc6f8)
+
 **A Model Context Protocol server for local LLMs — runs on shared hosting, zero dependencies.**
 
 Give your local LLM real tool access without running a second process, opening firewall ports, or touching Node.js or Python. Upload a handful of PHP files to any standard web host and you're done.
